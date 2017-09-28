@@ -12,4 +12,4 @@
 - [Name]
 - [State : "Completed", "Registration Open"]
 - [Length]
-- [Fee] 
+- [Fee]
