@@ -1,9 +1,9 @@
-  GET /races  
+  `GET /races  `
 
-  GET, POST, PUT, DELETE /races:/id  
+  `GET, POST, PUT, DELETE /races:/id  `
 
-  GET /runners  
+  `GET /runners  `
 
-  GET, POST, PUT, DELETE /runners/:id  
+  `GET, POST, PUT, DELETE /runners/:id  `
 
-  GET /race/:id/signed-up
+  `GET /race/:id/signed-up`
