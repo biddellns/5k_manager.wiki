@@ -1,6 +1,6 @@
 [:] = Enums  
 
-###### [Races]
+##### [Races]
 - [Location]
     - [Address]
         - [street]
@@ -13,3 +13,11 @@
 - [State : "Completed", "Registration Open"]
 - [Length]
 - [Fee]
+
+#### [RunnersInRace]
+- [FK: Race]
+- [FK: Runner]
+- [Waiver signed]
+- [Bib #]
+- [Paid Fee]
+
